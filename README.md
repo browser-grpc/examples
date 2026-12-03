@@ -10,6 +10,11 @@ CI that tests the runtimes.
 New here? Run your first RPC in the browser, no install:
 [live generator](https://browser-grpc.github.io/grpc-over-datachannels/app/).
 
+
+## Support
+
+If this project saves you time, Bitcoin tips help keep it maintained — gratefully accepted at [bc1qxmuahw98un4e5j84we4yptxncsy83c4pcx3dln](bitcoin:bc1qxmuahw98un4e5j84we4yptxncsy83c4pcx3dln).
+
 ## Scenarios
 
 - **Echo in every language** — the same unary / server-streaming /
@@ -53,7 +58,3 @@ Generated code may be used without restriction (see
 GENERATED-CODE-LICENSE.md); everything else is Apache-2.0
 (see LICENSE). Background and design posts:
 [project blog](https://c100k.blogspot.com/).
-
-## Support
-
-If this project saves you time, Bitcoin tips help keep it maintained — gratefully accepted at [bc1qxmuahw98un4e5j84we4yptxncsy83c4pcx3dln](bitcoin:bc1qxmuahw98un4e5j84we4yptxncsy83c4pcx3dln).
